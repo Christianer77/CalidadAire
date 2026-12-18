@@ -30,3 +30,11 @@ Cosas que **el documento no dice** o que están **inconsistentes**, para que las
 - No se incluyó el nombre del tutor en ningún archivo.
 - No se editó el cuaderno congelado ni se tocó `respaldos/` ni `models/`.
 - Toda cifra viene del documento de tesis; ninguna se recalculó.
+
+## E. Contraste con el documento de Drive (18-dic-2026)
+Se comparó el plan con la versión actual del documento en Google Drive (modificada por última vez el 9-dic-2026).
+- **Cifras:** todas las cifras con decimales de los archivos 00 a 14 aparecen en el documento. La única que no aparece escrita igual es "99,9 %" de remuestras en `08_resultados.md`: el documento la da como proporción 0,999 (Tabla 4.17, nota). Es la misma cifra.
+- **Figura 4.9:** el pie sigue diciendo "con la cobertura del ACI en proceso de validación para 2023–2024" (§4.2). Sigue sin corregir; ver B.2.
+- **Prototipo:** el documento actual ya dice que el prototipo se construyó (Objetivo 6 "Cumplido", §5.1), coherente con B.1.
+- **Calendario:** `00_indice.md` se actualizó desde el 18-dic-2026. Las fechas exactas de defensa siguen pendientes (A.1).
+- **Limitación del contraste:** se verificó cada cifra con el texto del documento, no cada afirmación cualitativa línea por línea.
