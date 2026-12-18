@@ -31,7 +31,7 @@
 
 ## Ruta de estudio sugerida
 
-La defensa está prevista **del 25 de enero al 11 de febrero de 2027** (dato dado por Christian; la fecha exacta dentro de esa ventana sigue pendiente). Desde hoy (9-dic-2026) faltan 47 días para el 25-ene y 64 para el 11-feb. El plan termina los estudios **antes del 25-ene** para cubrir el peor caso. Cada sesión es de 1,5 a 2 horas.
+La defensa está prevista **del 25 de enero al 11 de febrero de 2027** (dato dado por Christian; la fecha exacta dentro de esa ventana sigue pendiente). Con fecha de actualización **18-dic-2026** faltan 38 días para el 25-ene y 55 para el 11-feb. El plan termina los estudios **antes del 25-ene** para cubrir el peor caso. Cada sesión es de 1,5 a 2 horas.
 
 | Sesión | Qué estudiar | Meta al terminar |
 |--------|--------------|------------------|
@@ -46,16 +46,15 @@ La defensa está prevista **del 25 de enero al 11 de febrero de 2027** (dato dad
 | 9 | 11 preguntas del tribunal (en voz alta) | Responder cada pregunta en menos de 90 segundos |
 | 10 | Simulacro completo con el equipo (Kevin y Rodrigo) | Cronometrar y repartir quién responde qué |
 
-### Calendario sugerido (mío; ajústalo a tu agenda)
+### Calendario sugerido (actualizado el 18-dic-2026; ajústalo a tu agenda)
 | Semana | Fechas | Sesiones |
 |---|---|---|
-| 1 | 10–16 dic 2026 | 1 y 2 |
-| 2 | 17–23 dic | 3 y 4 |
-| 3 | 24–30 dic | 5 (semana ligera por fin de año) |
-| 4 | 31 dic – 6 ene 2027 | 6 |
-| 5 | 7–13 ene | 7 y 8 |
-| 6 | 14–20 ene | 9 y 10 (simulacro con Kevin y Rodrigo) |
-| 7 | 21–24 ene | Repaso de `12_cifras_clave.md` y `13` |
+| 1 | 18–23 dic 2026 | 1 y 2 |
+| 2 | 24–30 dic | 3 (semana ligera por fin de año) |
+| 3 | 31 dic – 6 ene 2027 | 4 y 5 |
+| 4 | 7–13 ene | 6 y 7 |
+| 5 | 14–20 ene | 8 y 9 |
+| 6 | 21–24 ene | 10 (simulacro con Kevin y Rodrigo) y repaso de `12_cifras_clave.md` y `13` |
 | Ventana de defensa | 25 ene – 11 feb | 20 minutos diarios de `12` y de las preguntas incómodas de `11` hasta conocer tu fecha exacta |
 
 Además: `14_guion_exposicion.md` es la guía de diapositivas para la exposición.
