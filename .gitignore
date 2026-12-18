@@ -1,0 +1,21 @@
+# Datos (se regeneran ejecutando el notebook)
+data/raw/**
+data/interim/**
+data/processed/**
+!data/**/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.parcial
+
+# Entorno roto y cache local
+entorno_respaldo_*/venv_roto/
+.atl/.skill-registry.cache.json

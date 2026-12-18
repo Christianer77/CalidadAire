@@ -1,0 +1,70 @@
+Metadata-Version: 2.4
+Name: project-calidad-aire
+Version: 0.1.0
+Summary: Proyecto de ciencia de datos para analizar la calidad del aire
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: jupyterlab>=4.0
+Requires-Dist: matplotlib>=3.7
+Requires-Dist: numpy>=1.24
+Requires-Dist: pandas>=2.0
+Requires-Dist: scikit-learn>=1.3
+Requires-Dist: seaborn>=0.13
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4; extra == "dev"
+Requires-Dist: ruff>=0.3; extra == "dev"
+
+# Proyecto de ciencia de datos: calidad del aire
+
+Plantilla para organizar un proyecto de ciencia de datos en Python. Separa los datos originales de los procesados, los experimentos exploratorios del código reutilizable y los artefactos generados del código fuente.
+
+## Estructura
+
+```text
+.
+├── configs/                 # Configuración versionada del proyecto
+├── data/
+│   ├── external/            # Datos de fuentes externas
+│   ├── interim/             # Datos intermedios durante el procesamiento
+│   ├── processed/           # Datos limpios y listos para análisis/modelado
+│   └── raw/                 # Datos originales; no modificarlos
+├── docs/                    # Documentación técnica y decisiones
+├── models/                  # Modelos entrenados (artefactos locales)
+├── notebooks/               # Exploración y análisis iterativo
+├── reports/
+│   └── figures/             # Gráficos y visualizaciones generados
+├── scripts/                 # Comandos de ejecución y tareas auxiliares
+├── src/
+│   └── calidad_aire/
+│       ├── data/            # Carga y validación de datos
+│       ├── features/        # Limpieza y creación de variables
+│       ├── models/          # Entrenamiento y evaluación
+│       └── visualization/   # Gráficos reutilizables
+└── tests/
+    ├── integration/         # Pruebas entre componentes
+    └── unit/                # Pruebas de funciones y módulos
+```
+
+## Inicio rápido
+
+Se recomienda Python 3.10 o superior. Desde la raíz del proyecto:
+
+```bash
+python -m venv .venv
+```
+
+Activa el entorno virtual y luego instala el proyecto y las herramientas de desarrollo:
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -e ".[dev]"
+```
+
+Ejecuta las pruebas con `pytest` y abre JupyterLab con `jupyter lab`.
+
+## Convenciones
+
+- Conserva `data/raw/` sin modificaciones; escribe las transformaciones en `data/interim/` y `data/processed/`.
+- Mantén la lógica reutilizable en `src/calidad_aire/`; usa notebooks para explorar, no como única ubicación del código de producción.
+- Guarda configuración no sensible en `configs/`. Usa variables de entorno para credenciales y no las subas al repositorio.
+- Los datos y artefactos generados se excluyen de Git por defecto. Versiona por separado los archivos pequeños que deban compartirse, o utiliza almacenamiento de artefactos/DVC si el proyecto lo requiere.
